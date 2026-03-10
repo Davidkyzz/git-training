@@ -1,0 +1,3 @@
+Name: John. 
+Interest: Artificial intelligence.
+Goal: Become an AI Engineer.
