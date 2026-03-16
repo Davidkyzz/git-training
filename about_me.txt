@@ -1,3 +1,4 @@
 Name: John. 
 Interest: Artificial intelligence.
 Goal: Become an AI Engineer.
+Favorite Language: Python.
